@@ -1,7 +1,7 @@
 {
   "settings": {
-    "prefix": "!",
-    "bot_name": "User",
+    "prefix": "+",
+    "bot_name": "steph",
     "bot_mode": "private",
     "language": "en",
     "antidelete_enabled": false,
@@ -12,13 +12,6 @@
   "groups": {},
   "sudoUsers": [],
   "premiumUsers": [],
-  "userMedia": {
-    "audio_test": {
-      "media_name": "test",
-      "media_type": "audio",
-      "file_path": "user_media\\237650471093\\test.mp3",
-      "created_at": "2025-10-22T09:00:32.327Z"
-    }
-  },
+  "userMedia": {},
   "userWarnings": {}
 }

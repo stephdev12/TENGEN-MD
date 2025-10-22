@@ -32,7 +32,7 @@ const config = {
     antilinkThreshold: parseInt(process.env.ANTILINK_THRESHOLD) || 3,
     antispamThreshold: parseInt(process.env.ANTISPAM_THRESHOLD) || 5,
 
-    updateZipUrl: process.env.UPDATE_ZIP_URL || "https://github.com/stephdev12/TENGEN-MD/archive/refs/heads/main.zip",
+    updateZipUrl: process.env.UPDATE_ZIP_URL || "https://github.com/stephdev12/tengen_bot/archive/refs/heads/main.zip",
 };
 
 export default config;
