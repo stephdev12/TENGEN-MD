@@ -1,0 +1,24 @@
+{
+  "settings": {
+    "prefix": "!",
+    "bot_name": "User",
+    "bot_mode": "private",
+    "language": "en",
+    "antidelete_enabled": false,
+    "autoreact_enabled": false,
+    "menu_image": "https://i.postimg.cc/gjZbjhfx/default-menu.jpg",
+    "welcome_image": "https://i.postimg.cc/6Qq7gWb9/default-welcome.jpg"
+  },
+  "groups": {},
+  "sudoUsers": [],
+  "premiumUsers": [],
+  "userMedia": {
+    "audio_test": {
+      "media_name": "test",
+      "media_type": "audio",
+      "file_path": "user_media\\237650471093\\test.mp3",
+      "created_at": "2025-10-22T09:00:32.327Z"
+    }
+  },
+  "userWarnings": {}
+}
